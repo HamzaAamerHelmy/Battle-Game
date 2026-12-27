@@ -150,10 +150,7 @@ void checkChooses(stPlayer &player, stPlayer &computer)
     {
         int randomNumberHeal = randomNumber(10, 25);
 
-        if (player.HP >= 100)
-        {
-        }
-        else
+        if (!player.HP >= 100)
         {
             player.HP = player.HP + randomNumberHeal;
         }

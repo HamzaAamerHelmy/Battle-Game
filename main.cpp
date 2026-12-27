@@ -48,7 +48,7 @@ void printMainMenuScreen()
          << endl;
 }
 
-short readUserGameChoose()
+short readMainMenuChoose()
 {
     short userInput = 0;
 
@@ -436,7 +436,7 @@ string startGame(stPlayer player, stPlayer computer)
 void PlayGame(short &choose, stPlayer player, stPlayer computer)
 {
     printMainMenuScreen();
-    choose = readUserGameChoose();
+    choose = readMainMenuChoose();
     while (choose != 3)
     {
         if (choose == 1)
@@ -452,7 +452,7 @@ void PlayGame(short &choose, stPlayer player, stPlayer computer)
             pageHowToPlay();
         }
         printMainMenuScreen();
-        choose = readUserGameChoose();
+        choose = readMainMenuChoose();
     }
 }
 

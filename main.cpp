@@ -94,8 +94,6 @@ void pageHowToPlay()
          << endl;
     cout << "Press any key to return ..";
     char input = _getch();
-
-    resetScreen();
 }
 
 int fillComputerInput()
